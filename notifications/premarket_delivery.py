@@ -10,7 +10,7 @@ class TelegramDeliveryError(RuntimeError):
 
 
 def _format_candidate(candidate: dict[str, Any]) -> str:
-    change = candidate.get("change_percent")
+    change = candidate.get("change_percents")
     change_text = f"{change:+.2f}%" if isinstance(change, (float, int)) else "n/a"
     line = (
         f"- {candidate['company']} ({candidate['symbol']}, {candidate['exchange']}): "

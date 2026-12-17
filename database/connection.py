@@ -6,7 +6,7 @@ from config import settings
 
 
 class InMemoryRepository:
-    """Development repository. It is isolated and clearly not persistent."""
+    """Development repository. It is being isolated and clearly not persistent."""
 
     def __init__(self) -> None:
         self.collections: dict[str, list[dict[str, Any]]] = {}
